@@ -1,0 +1,17 @@
+{
+  "name": "kanso",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "Kanso — Kanban offline-first",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

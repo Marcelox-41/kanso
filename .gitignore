@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Artefactos de build (se regeneran con `npm run build`)
+dist/
+
+# Copias internas antiguas del código
+backups/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.local
+
+# Logs y temporales
+*.log
+npm-debug.log*
+coverage/
+*.tmp
+*.bak
+*.swp
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

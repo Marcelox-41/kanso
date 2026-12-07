@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f4f6" />
+    <meta
+      name="description"
+      content="Kanso — Kanban offline-first, rápido y con los datos bajo tu control."
+    />
+    <title>Kanso — Kanban offline-first</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-boot">
+      <div class="boot-loader" role="status" aria-live="polite">
+        <span class="boot-mark">K</span>
+        <span class="boot-text">Cargando Kanso…</span>
+      </div>
+    </div>
+    <input
+      type="file"
+      id="import-file"
+      accept="application/json,.json"
+      data-import-file
+      hidden
+    />
+    <noscript>
+      <div class="noscript">
+        Kanso necesita JavaScript para funcionar. Es una app local: tus datos no
+        salen de este dispositivo.
+      </div>
+    </noscript>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
