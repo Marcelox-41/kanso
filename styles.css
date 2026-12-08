@@ -149,6 +149,7 @@ a {
   display: grid;
   place-items: center;
   height: 100vh;
+  height: 100dvh;
 }
 .boot-loader {
   display: flex;
@@ -178,11 +179,13 @@ a {
 #app,
 .app {
   height: 100vh;
+  height: 100dvh;
 }
 
 .app {
   display: grid;
   grid-template-columns: 64px 272px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
   background: var(--bg);
   overflow: hidden;
 }
@@ -1073,8 +1076,10 @@ a {
   width: 318px;
   flex: 0 0 318px;
   height: calc(100vh - 205px);
+  height: calc(100dvh - 205px);
   min-height: 380px;
   max-height: calc(100vh - 205px);
+  max-height: calc(100dvh - 205px);
   padding: 10px;
   border-radius: 15px;
   background: var(--column-bg);
@@ -2655,7 +2660,9 @@ kbd {
     width: 290px;
     flex-basis: 290px;
     height: calc(100vh - 235px);
+    height: calc(100dvh - 235px);
     max-height: calc(100vh - 235px);
+    max-height: calc(100dvh - 235px);
   }
   .filter-bar {
     padding: 8px 16px 0;
@@ -2728,6 +2735,7 @@ kbd {
     width: 84vw;
     flex-basis: 84vw;
     max-height: calc(100vh - 250px);
+    max-height: calc(100dvh - 250px);
   }
   .drawer {
     width: 100vw;

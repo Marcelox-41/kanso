@@ -1,4 +1,4 @@
-const CACHE = "kanso-v30";
+const CACHE = "kanso-v31";
 const ASSETS = [
   "./",
   "./index.html",
